@@ -4,9 +4,9 @@
 
 [English](#english) · [العربية](#العربية)
 
-[![Watch the how-to video](https://raw.githubusercontent.com/bato979/teaching-video/media/poster.jpg)](https://github.com/bato979/teaching-video/blob/media/how-to.mp4)
+[![Watch the how-to video](https://raw.githubusercontent.com/bato979/teaching-video/media/poster.jpg)](https://bato979.github.io/teaching-video/)
 
-**[Watch how to install and use it](https://github.com/bato979/teaching-video/blob/media/how-to.mp4)** (under 3 minutes, English with captions), or [download the video](https://github.com/bato979/teaching-video/releases/latest/download/how-to-video.mp4). The screens in it are simplified, so yours may look a little different.
+**[Watch how to install and use it](https://bato979.github.io/teaching-video/)** (under 3 minutes, English with captions), or [download the video](https://github.com/bato979/teaching-video/releases/latest/download/how-to-video.mp4). The screens in it are simplified, so yours may look a little different.
 
 ## English
 
@@ -85,7 +85,7 @@ It takes a while, especially for a long lecture, and a long video can reach the 
 
 ### فيديو الشرح
 
-**[شاهد طريقة التركيب والاستخدام](https://github.com/bato979/teaching-video/blob/media/how-to.mp4)** (أقل من ٣ دقائق، بالإنجليزي مع ترجمة مكتوبة بالإنجليزي).
+**[شاهد طريقة التركيب والاستخدام](https://bato979.github.io/teaching-video/)** (أقل من ٣ دقائق، بالإنجليزي مع ترجمة مكتوبة بالإنجليزي).
 
 ### التحميل
 
