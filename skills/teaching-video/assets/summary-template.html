@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{{TITLE}}: the summary</title><style>
+/* {{FONTS}} and {{C0}} to {{C6}} are filled in by summary.py from the lesson's theme. For Arabic set <html lang="ar" dir="rtl">. */
+@font-face{font-family:F;font-weight:400;src:url({{FONTS}}/F400.ttf)}@font-face{font-family:F;font-weight:600;src:url({{FONTS}}/F600.ttf)}@font-face{font-family:F;font-weight:700;src:url({{FONTS}}/F700.ttf)}@font-face{font-family:F;font-weight:800;src:url({{FONTS}}/F800.ttf)}
+@font-face{font-family:N;src:url({{FONTS}}/N600.ttf)}@font-face{font-family:A;font-weight:400;src:url({{FONTS}}/A500.ttf)}@font-face{font-family:A;font-weight:700;src:url({{FONTS}}/A700.ttf)}@font-face{font-family:X;src:url({{FONTS}}/X500.ttf)}
+@page{size:A4;margin:11mm 13mm 12mm;background:{{C4}};@bottom-left{content:"{{TITLE}}, study summary";font:600 7.5pt F,A;color:{{C2}}}@bottom-right{content:counter(page) " / " counter(pages);font:600 7.5pt F,A;color:{{C2}}}}
+@page:first{margin-top:0}
+*{box-sizing:border-box;margin:0;padding:0}body{font:400 9pt/1.38 F,A,X;color:{{C3}};-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[dir=rtl] body{font-family:A,F,X;line-height:1.6}b{font-weight:700}
+h2{font:15pt/1.15 N,A,X;color:{{C1}};margin:3.8mm 0 1.6mm;break-after:avoid}h2 small{font:600 8.5pt F,A,X;color:{{C2}};margin-inline-start:2mm}
+.hero{background:{{C0}};color:#FFF9F2;margin:0 -13mm;padding:9mm 13mm 6mm}.hero h1{font:30pt/1.05 N,A,X}.hero p{font-size:10.4pt;margin-top:2.6mm;max-width:150mm;opacity:.9}
+.nums{display:flex;gap:7mm;margin-top:4mm}.nums span{font:17pt/1 N,A,X;color:{{C6}};display:block}.nums em{font:600 7.8pt F,A,X;font-style:normal;opacity:.95}
+.g{display:flex;gap:2.6mm;margin-bottom:2.4mm}.g>div{flex:1}.c{background:#fff;border:.3mm solid {{C5}};border-radius:2mm;padding:2.6mm 3mm;break-inside:avoid}.c h3{font:800 9.4pt F,A,X;color:{{C2}};margin-bottom:.8mm}
+ul{list-style:none}li{padding-inline-start:3.2mm;position:relative}li:before{content:"";position:absolute;inset-inline-start:0;top:1.7mm;width:1.2mm;height:1.2mm;border-radius:1mm;background:{{C6}}}
+sub,sup{font-size:70%;line-height:0}table{width:100%;break-inside:avoid;border-collapse:separate;border-spacing:0;font-size:8.8pt;border:.3mm solid {{C5}};border-radius:2mm;background:#fff}tr{break-inside:avoid}th{background:{{C1}};color:#FFF9F2;text-align:start;font-weight:700;padding:1.5mm 2.4mm}th:first-child{border-start-start-radius:1.7mm}th:last-child{border-start-end-radius:1.7mm}td{padding:1.5mm 2.4mm;vertical-align:top;border-top:.25mm solid {{C5}}}td:first-child{font-weight:700;color:{{C1}}}
+.gist{background:#fff;border-inline-start:1.4mm solid {{C6}};border-radius:1mm;padding:2.6mm 3.6mm;margin-top:3.4mm;font-size:9.8pt;break-inside:avoid}
+.bar{background:{{C1}};color:#FFF9F2;border-radius:2mm;padding:2mm 3mm;font-weight:600;margin:2.4mm 0;break-inside:avoid}.bar b{color:{{C6}}}
+.warn{background:#FFF1D6;border:.3mm solid #EDB95A;border-radius:2mm;padding:2.2mm 3mm;margin:2.4mm 0;color:#3A2508;break-inside:avoid}
+.star{display:inline-block;background:{{C0}};color:{{C6}};border-radius:2mm;padding:.1mm 1.6mm;font:700 7pt F,A,X;white-space:nowrap}
+.sum{display:flex;gap:2.6mm;margin:1mm 0 2.4mm}.sum div{flex:1;background:#fff;border:.3mm solid {{C5}};border-radius:2mm;padding:2mm 3mm;text-align:center;break-inside:avoid}.sum b{display:block;font:14pt/1.25 N,A,X;color:{{C1}}}
+ol.q{padding-inline-start:5mm}ol.q li{padding:0;margin-bottom:1.1mm}ol.q li:before{display:none}.ans{columns:2;column-gap:6mm;font-size:8.6pt}.ans p{margin-bottom:1.1mm;break-inside:avoid}.ans b{color:{{C1}}}
+.src{font-size:7.8pt;opacity:.8;line-height:1.45}
+</style></head><body>
+<!-- Keep the order. Delete blocks the lesson does not need. Two or three pages. Read references/summary-guide.md first. -->
+<div class="hero"><h1>{{TITLE}}</h1><p>{{ONE SENTENCE: what this covers and how to use the page}}</p>
+<div class="nums"><div><span>{{NUMBER}}</span><em>{{what it is}}</em></div><div><span>{{NUMBER}}</span><em>{{what it is}}</em></div><div><span>{{NUMBER}}</span><em>{{what it is}}</em></div></div></div>
+<div class="gist"><b>In one minute.</b> {{The whole story in 3 to 5 sentences, causes joined with "so" and "because".}}</div>
+<h2>{{Chapter name}} <small>{{optional side line}}</small></h2>
+<div class="g"><div class="c"><h3>{{Card}}</h3><ul><li>{{Point}}</li></ul></div><div class="c"><h3>{{Card}}</h3><ul><li><span class="star">★ Teacher</span> {{Point the teacher stressed}}</li></ul></div></div>
+<div class="bar">{{The one line to remember from this chapter, <b>key words</b> marked}}</div>
+<table><tr><th style="width:24%">{{Step or question}}</th><th>{{What happens}}</th></tr><tr><td>{{A}}</td><td>{{B}}</td></tr></table>
+<div class="sum"><div>{{what}}<b>{{working}}</b></div><div>{{what}}<b>{{result}}</b></div></div>
+<h2>Remember it <small>first understand the list, then use the word</small></h2>
+<table><tr><th style="width:16%">{{WORD}}</th><th style="width:34%">{{what the list is}}</th><th>{{why, in a few words}}</th></tr><tr><td><b>{{Letter}}</b></td><td><b>{{L}}</b>{{etter's item}}</td><td>{{...}}</td></tr></table>
+<h2>Easy to mix up</h2>
+<table><tr><th style="width:24%"></th><th>{{This}}</th><th>{{That}}</th></tr><tr><td>{{Difference}}</td><td>{{...}}</td><td>{{...}}</td></tr></table>
+<h2>Where the sources differ</h2>
+<table><tr><th style="width:18%">Point</th><th style="width:36%">Your source</th><th>Other sources</th></tr><tr><td>{{Point}}</td><td>{{page and what it says}}</td><td>{{what, who, year}}</td></tr></table>
+<h2>Test yourself <small>cover the rest of the page and answer out loud</small></h2>
+<ol class="q"><li>{{Question that needs an explanation, not a yes}}</li></ol>
+<div class="warn"><b>Make it stick:</b> answer these again tomorrow, in 3 days and in a week. Trying to remember works better than reading again.</div>
+<h2>Answers</h2><div class="ans"><p><b>1.</b> {{Answer}}</p></div>
+<h2>Sources</h2><p class="src">{{Yours first, then outside ones with year. What is a claim of one source only.}}</p>
+</body></html>

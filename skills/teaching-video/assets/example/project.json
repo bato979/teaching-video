@@ -1,0 +1,13 @@
+{
+ "title": "How planes stay up",
+ "lang": "en",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "theme": "ocean",
+ "target_minutes": 8.0,
+ "max_minutes": 20.0,
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "say": {"NASA's": "Nassa's"}
+}

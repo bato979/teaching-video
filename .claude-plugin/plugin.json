@@ -1,0 +1,21 @@
+{
+  "name": "teaching-video",
+  "displayName": "Teaching Video",
+  "version": "1.0.0",
+  "description": "Turns a topic, lecture, PDF or link into a narrated, animated HD teaching video with captions, self-test pauses, exam questions and mnemonics, plus a designed summary PDF.",
+  "author": {
+    "name": "bato979",
+    "url": "https://github.com/bato979"
+  },
+  "homepage": "https://github.com/bato979/teaching-video",
+  "repository": "https://github.com/bato979/teaching-video",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "education",
+    "video",
+    "study",
+    "lecture",
+    "summary",
+    "arabic"
+  ]
+}

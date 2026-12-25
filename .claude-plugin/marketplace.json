@@ -1,0 +1,15 @@
+{
+  "name": "bato979-teaching-video",
+  "owner": {
+    "name": "bato979"
+  },
+  "description": "Teaching Video: turn any topic or lecture into an animated video lesson.",
+  "plugins": [
+    {
+      "name": "teaching-video",
+      "source": "./",
+      "description": "Turns a topic, lecture, PDF or link into a narrated, animated HD teaching video with captions, self-test pauses, exam questions and mnemonics, plus a designed summary PDF.",
+      "category": "education"
+    }
+  ]
+}
