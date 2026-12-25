@@ -4,7 +4,9 @@
 
 [English](#english) · [العربية](#العربية)
 
-<!-- video -->
+[![Watch the how-to video](https://raw.githubusercontent.com/bato979/teaching-video/media/poster.jpg)](https://github.com/bato979/teaching-video/blob/media/how-to.mp4)
+
+**[Watch how to install and use it](https://github.com/bato979/teaching-video/blob/media/how-to.mp4)** (under 3 minutes, English with captions), or [download the video](https://github.com/bato979/teaching-video/releases/latest/download/how-to-video.mp4). The screens in it are simplified, so yours may look a little different.
 
 ## English
 
@@ -80,6 +82,10 @@ It takes a while, especially for a long lecture, and a long video can reach the 
 - فيديو واحد واضح (1080p) برسوم تتحرك مع الشرح، وترجمة مكتوبة، وفصول
 - ملخص PDF من صفحتين إلى ثلاث، يُراجع نقطة نقطة مع مصدرك
 - وقفات تفكير، وأسئلة اختبار، وطرق حفظ (mnemonics) يرجع يسألك عنها
+
+### فيديو الشرح
+
+**[شاهد طريقة التركيب والاستخدام](https://github.com/bato979/teaching-video/blob/media/how-to.mp4)** (أقل من ٣ دقائق، بالإنجليزي مع ترجمة مكتوبة بالإنجليزي).
 
 ### التحميل
 
